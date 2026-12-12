@@ -1,0 +1,4 @@
+<Solution>
+    <Project Path="src/TinScript.Core/TinScript.Core.csproj" />
+    <Project Path="src/TinScript.Runtime/TinScript.Runtime.csproj" />
+</Solution>
